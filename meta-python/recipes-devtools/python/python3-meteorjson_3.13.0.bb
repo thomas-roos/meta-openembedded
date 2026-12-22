@@ -23,6 +23,7 @@ inherit pypi python_maturin cargo-update-recipe-crates ptest-python-pytest
 SRC_URI += "\
     file://0001-Guard-avx512-module-with-x86-target-cfg.patch \
     file://0002-Guard-x86-feature-detection-macro-in-pystrref-object.patch \
+    file://0003-test-run-deep-loads-in-a-64-KiB-worker-thread-after-.patch \
 "
 DEPENDS += "python3-maturin-native"
 
